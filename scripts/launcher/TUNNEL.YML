@@ -1,0 +1,9 @@
+# Replace both placeholders with your own configuration before use.
+tunnels:
+  - name: finsec
+    type: http
+    local_addr: "REPLACE_WITH_GUEST_HOST_ONLY_IPV4"
+    local_port: 8888
+    subdomain: "REPLACE_WITH_YOUR_SUBDOMAIN"
+inspect:
+  enabled: false

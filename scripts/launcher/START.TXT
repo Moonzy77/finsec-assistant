@@ -1,0 +1,9 @@
+Finsec Assistant dev1
+Install: bash setup.sh
+Start: bash run.sh
+1 = Qwen + tunnel web server; enter your own host-only addresses, HTTPS origin and passwords.
+2 = Qwen + local web server (http://127.0.0.1:8443).
+3 = model only, 4 = tunnel web only, 5 = local web only.
+6 = smoke test, 7 = comparative evaluation.
+Ctrl+C stops the current launch. Export the case before stopping.
+See README.md and docs/NETWORK.md for configuration.
