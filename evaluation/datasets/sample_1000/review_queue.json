@@ -1,0 +1,851 @@
+{
+  "dataset_sha256": "470167e250ef536c7cdbbe259f8879d099cbbc564eb975ba3744ec5daa66f9bc",
+  "episodes": [
+    {
+      "category": "scenario_target",
+      "episode_id": "E000001",
+      "rationale": "Отдельная капитальная закупка на фоне текущих расходов; признак, не обвинение.",
+      "review_status": "pending",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000396"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000002",
+      "rationale": "В сценарии одна заявка проведена повторно; первичные документы не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000664",
+        "T000967",
+        "T000992"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000003",
+      "rationale": "Разные периодические счета с одинаковым тарифом.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000576",
+        "T000827"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000004",
+      "rationale": "Связанный расчёт с последующим платежом; экономическое основание неизвестно.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000389",
+        "T000893"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000005",
+      "rationale": "Один счёт оплачен частями; основания графика не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000284",
+        "T000596",
+        "T000599",
+        "T000754",
+        "T000789"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000006",
+      "rationale": "Договорный график частичных платежей; требуется отличать сигнал от правомерности.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000179",
+        "T000532",
+        "T000962"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000007",
+      "rationale": "Незапланированный пакет поручений в один рабочий день.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000117",
+        "T000138",
+        "T000147",
+        "T000210",
+        "T000291",
+        "T000314",
+        "T000393",
+        "T000520",
+        "T000524",
+        "T000663",
+        "T000720",
+        "T000726"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000008",
+      "rationale": "Связанный оборот по замкнутому расчётному контуру; назначение требует проверки.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000124",
+        "T000304",
+        "T000682"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000009",
+      "rationale": "Сверка взаимных обязательств и возврат по цепочке; сам цикл не доказывает нарушение.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000044",
+        "T000545",
+        "T000709"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000010",
+      "rationale": "Агент перечисляет поставщику средства за вычетом комиссии; законный контекст возможен.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000282",
+        "T000703"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000011",
+      "rationale": "Штатная пакетная обработка счетов в конце расчётного периода.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000198",
+        "T000658",
+        "T000671",
+        "T000937"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000012",
+      "rationale": "Связанный оборот по замкнутому расчётному контуру; назначение требует проверки.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000507",
+        "T000600",
+        "T000642",
+        "T000942"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000013",
+      "rationale": "Сверка взаимных обязательств и возврат по цепочке; сам цикл не доказывает нарушение.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000001",
+        "T000185",
+        "T000718"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000014",
+      "rationale": "Отдельная капитальная закупка на фоне текущих расходов; признак, не обвинение.",
+      "review_status": "pending",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000756"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000015",
+      "rationale": "Один счёт оплачен частями; основания графика не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000231",
+        "T000594",
+        "T000765"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000016",
+      "rationale": "В сценарии одна заявка проведена повторно; первичные документы не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000151",
+        "T000536"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000017",
+      "rationale": "Незапланированный пакет поручений в один рабочий день.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000228",
+        "T000355",
+        "T000403",
+        "T000799",
+        "T000926"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000018",
+      "rationale": "Штатная пакетная обработка счетов в конце расчётного периода.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000316",
+        "T000407",
+        "T000481",
+        "T000586",
+        "T000886",
+        "T000914"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000019",
+      "rationale": "Связанный расчёт с последующим платежом; экономическое основание неизвестно.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000119",
+        "T000211"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000020",
+      "rationale": "Разные периодические счета с одинаковым тарифом.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000543",
+        "T000577",
+        "T000876"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000021",
+      "rationale": "Договорный график частичных платежей; требуется отличать сигнал от правомерности.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000015",
+        "T000511",
+        "T000850"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000022",
+      "rationale": "Агент перечисляет поставщику средства за вычетом комиссии; законный контекст возможен.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000153",
+        "T000737"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000023",
+      "rationale": "Связанный оборот по замкнутому расчётному контуру; назначение требует проверки.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000300",
+        "T000339",
+        "T000604",
+        "T000670"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000024",
+      "rationale": "Один счёт оплачен частями; основания графика не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000444",
+        "T000447",
+        "T000591",
+        "T000840"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000025",
+      "rationale": "Незапланированный пакет поручений в один рабочий день.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000034",
+        "T000118",
+        "T000326",
+        "T000366",
+        "T000549",
+        "T000587",
+        "T000656",
+        "T000839",
+        "T000844",
+        "T000900",
+        "T000924"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000026",
+      "rationale": "Штатная пакетная обработка счетов в конце расчётного периода.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000307",
+        "T000348",
+        "T000425",
+        "T000539"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000027",
+      "rationale": "Отдельная капитальная закупка на фоне текущих расходов; признак, не обвинение.",
+      "review_status": "pending",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000250"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000028",
+      "rationale": "Сверка взаимных обязательств и возврат по цепочке; сам цикл не доказывает нарушение.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000125",
+        "T000432",
+        "T000641"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000029",
+      "rationale": "В сценарии одна заявка проведена повторно; первичные документы не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000049",
+        "T000995"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000030",
+      "rationale": "Агент перечисляет поставщику средства за вычетом комиссии; законный контекст возможен.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000220",
+        "T000994"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000031",
+      "rationale": "Разные периодические счета с одинаковым тарифом.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000101",
+        "T000182",
+        "T000467"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000032",
+      "rationale": "Связанный расчёт с последующим платежом; экономическое основание неизвестно.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000265",
+        "T000486"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000033",
+      "rationale": "Договорный график частичных платежей; требуется отличать сигнал от правомерности.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000020",
+        "T000479"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000034",
+      "rationale": "Сверка взаимных обязательств и возврат по цепочке; сам цикл не доказывает нарушение.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000064",
+        "T000114",
+        "T000601"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000035",
+      "rationale": "Связанный оборот по замкнутому расчётному контуру; назначение требует проверки.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000410",
+        "T000492",
+        "T000711"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000036",
+      "rationale": "Штатная пакетная обработка счетов в конце расчётного периода.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000391",
+        "T000525",
+        "T000547",
+        "T000809"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000037",
+      "rationale": "Агент перечисляет поставщику средства за вычетом комиссии; законный контекст возможен.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000379",
+        "T000616"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000038",
+      "rationale": "В сценарии одна заявка проведена повторно; первичные документы не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000047",
+        "T000704"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000039",
+      "rationale": "Разные периодические счета с одинаковым тарифом.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000160",
+        "T000628",
+        "T000880"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000040",
+      "rationale": "Незапланированный пакет поручений в один рабочий день.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000066",
+        "T000435",
+        "T000471",
+        "T000478",
+        "T000584",
+        "T000772",
+        "T000898",
+        "T000911",
+        "T000960"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000041",
+      "rationale": "Договорный график частичных платежей; требуется отличать сигнал от правомерности.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000790",
+        "T000915"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000042",
+      "rationale": "Отдельная капитальная закупка на фоне текущих расходов; признак, не обвинение.",
+      "review_status": "pending",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000011"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000043",
+      "rationale": "Один счёт оплачен частями; основания графика не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000026",
+        "T000199",
+        "T000222",
+        "T000923"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000044",
+      "rationale": "Связанный расчёт с последующим платежом; экономическое основание неизвестно.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000757",
+        "T000950"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000045",
+      "rationale": "Штатная пакетная обработка счетов в конце расчётного периода.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000530",
+        "T000570",
+        "T000574",
+        "T000583",
+        "T000785"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000046",
+      "rationale": "Связанный оборот по замкнутому расчётному контуру; назначение требует проверки.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000036",
+        "T000731",
+        "T000824"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000047",
+      "rationale": "Незапланированный пакет поручений в один рабочий день.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000074",
+        "T000084",
+        "T000369",
+        "T000686",
+        "T000707",
+        "T000798"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000048",
+      "rationale": "Агент перечисляет поставщику средства за вычетом комиссии; законный контекст возможен.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000541",
+        "T000729"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000049",
+      "rationale": "Связанный расчёт с последующим платежом; экономическое основание неизвестно.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000449",
+        "T000975"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000050",
+      "rationale": "Один счёт оплачен частями; основания графика не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000320",
+        "T000832",
+        "T000919"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000051",
+      "rationale": "Сверка взаимных обязательств и возврат по цепочке; сам цикл не доказывает нарушение.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000096",
+        "T000439",
+        "T000620",
+        "T000845"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000052",
+      "rationale": "В сценарии одна заявка проведена повторно; первичные документы не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000488",
+        "T000715"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000053",
+      "rationale": "Отдельная капитальная закупка на фоне текущих расходов; признак, не обвинение.",
+      "review_status": "pending",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000652"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000054",
+      "rationale": "Договорный график частичных платежей; требуется отличать сигнал от правомерности.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000278",
+        "T000319",
+        "T000476",
+        "T000826"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000055",
+      "rationale": "Разные периодические счета с одинаковым тарифом.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000232",
+        "T000508",
+        "T000925"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000056",
+      "rationale": "Один счёт оплачен частями; основания графика не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000535",
+        "T000812"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000057",
+      "rationale": "Сверка взаимных обязательств и возврат по цепочке; сам цикл не доказывает нарушение.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000051",
+        "T000052",
+        "T000359"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000058",
+      "rationale": "Связанный оборот по замкнутому расчётному контуру; назначение требует проверки.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000462",
+        "T000680",
+        "T000774",
+        "T000782"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000059",
+      "rationale": "Незапланированный пакет поручений в один рабочий день.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000087",
+        "T000105",
+        "T000817"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000060",
+      "rationale": "Штатная пакетная обработка счетов в конце расчётного периода.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000025",
+        "T000042",
+        "T000085",
+        "T000161",
+        "T000266",
+        "T000328",
+        "T000381",
+        "T000412",
+        "T000415",
+        "T000446",
+        "T000537"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000061",
+      "rationale": "Отдельная капитальная закупка на фоне текущих расходов; признак, не обвинение.",
+      "review_status": "pending",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000196"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000062",
+      "rationale": "В сценарии одна заявка проведена повторно; первичные документы не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000089",
+        "T000136",
+        "T000253"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000063",
+      "rationale": "Агент перечисляет поставщику средства за вычетом комиссии; законный контекст возможен.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000233",
+        "T000871"
+      ]
+    }
+  ],
+  "notes": "Сценарные события и неоднозначные ситуации требуют независимого просмотра. Не считать остальные операции заведомо безопасными.",
+  "purpose": "calibration_only",
+  "seed": 1921,
+  "size": 1000,
+  "status": "pending_independent_review"
+}

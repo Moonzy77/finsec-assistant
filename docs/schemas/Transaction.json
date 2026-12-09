@@ -1,0 +1,114 @@
+{
+  "$defs": {
+    "SourceRow": {
+      "additionalProperties": false,
+      "properties": {
+        "record_no": {
+          "exclusiveMinimum": 0,
+          "title": "Record No",
+          "type": "integer"
+        },
+        "line_start": {
+          "exclusiveMinimum": 0,
+          "title": "Line Start",
+          "type": "integer"
+        },
+        "line_end": {
+          "exclusiveMinimum": 0,
+          "title": "Line End",
+          "type": "integer"
+        },
+        "raw_timestamp": {
+          "maxLength": 25,
+          "title": "Raw Timestamp",
+          "type": "string"
+        },
+        "raw_amount": {
+          "maxLength": 15,
+          "title": "Raw Amount",
+          "type": "string"
+        }
+      },
+      "required": [
+        "record_no",
+        "line_start",
+        "line_end",
+        "raw_timestamp",
+        "raw_amount"
+      ],
+      "title": "SourceRow",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "transaction_id": {
+      "maxLength": 64,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+      "title": "Transaction Id",
+      "type": "string"
+    },
+    "timestamp": {
+      "title": "Timestamp",
+      "type": "string"
+    },
+    "sender_id": {
+      "maxLength": 64,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+      "title": "Sender Id",
+      "type": "string"
+    },
+    "receiver_id": {
+      "maxLength": 64,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+      "title": "Receiver Id",
+      "type": "string"
+    },
+    "amount_minor": {
+      "exclusiveMinimum": 0,
+      "maximum": 99999999999999,
+      "title": "Amount Minor",
+      "type": "integer"
+    },
+    "currency": {
+      "const": "RUB",
+      "title": "Currency",
+      "type": "string"
+    },
+    "description": {
+      "default": "",
+      "maxLength": 1024,
+      "title": "Description",
+      "type": "string"
+    },
+    "sender_name": {
+      "default": "",
+      "maxLength": 128,
+      "title": "Sender Name",
+      "type": "string"
+    },
+    "receiver_name": {
+      "default": "",
+      "maxLength": 128,
+      "title": "Receiver Name",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/SourceRow"
+    }
+  },
+  "required": [
+    "transaction_id",
+    "timestamp",
+    "sender_id",
+    "receiver_id",
+    "amount_minor",
+    "currency",
+    "source"
+  ],
+  "title": "Transaction",
+  "type": "object"
+}

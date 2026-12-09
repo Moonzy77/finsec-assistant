@@ -1,0 +1,15 @@
+{
+  "cases": 30,
+  "hybrid_attempted": 0,
+  "hybrid_valid": 0,
+  "first_attempt_valid": 0,
+  "first_attempt_rate": null,
+  "valid_rate": null,
+  "platform": "анонимные",
+  "python": "3.13.5",
+  "model": "existing local Qwen GGUF (verify runtime identity separately)",
+  "method_note": "Python and hybrid use all operations as analysis input; hybrid model context is bounded; raw baseline receives all 22 rows. Expert review and independent labels are required.",
+  "expert_review": "not_performed",
+  "control_labels": "not_independently_reviewed",
+  "acceptance": "not_established"
+}

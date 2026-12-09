@@ -1,0 +1,115 @@
+{
+  "$defs": {
+    "Ratio": {
+      "additionalProperties": false,
+      "properties": {
+        "numerator": {
+          "title": "Numerator",
+          "type": "integer"
+        },
+        "denominator": {
+          "exclusiveMinimum": 0,
+          "title": "Denominator",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator"
+      ],
+      "title": "Ratio",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "fact_id": {
+      "title": "Fact Id",
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "amount_minor",
+        "count",
+        "duration_seconds",
+        "ratio",
+        "utc",
+        "text"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "$ref": "#/$defs/Ratio"
+        },
+        {
+          "type": "string"
+        }
+      ],
+      "title": "Value"
+    },
+    "unit": {
+      "title": "Unit",
+      "type": "string"
+    },
+    "scope": {
+      "enum": [
+        "dataset",
+        "selection",
+        "finding"
+      ],
+      "title": "Scope",
+      "type": "string"
+    },
+    "source_tx_ids": {
+      "items": {
+        "maxLength": 64,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+        "type": "string"
+      },
+      "title": "Source Tx Ids",
+      "type": "array"
+    },
+    "rule_id": {
+      "anyOf": [
+        {
+          "enum": [
+            "R-01",
+            "R-02",
+            "R-03",
+            "R-04",
+            "R-05",
+            "R-07"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Rule Id"
+    },
+    "method": {
+      "title": "Method",
+      "type": "string"
+    }
+  },
+  "required": [
+    "fact_id",
+    "kind",
+    "value",
+    "unit",
+    "scope",
+    "source_tx_ids",
+    "method"
+  ],
+  "title": "Fact",
+  "type": "object"
+}

@@ -1,0 +1,28 @@
+Python 3.13.5
+........................................................................ [ 20%]
+........................................................................ [ 40%]
+........................................................................ [ 60%]
+........................................................................ [ 80%]
+.....................................................................    [100%]
+357 passed, 1 skipped in 23.11s
+test_allow_only_configured_host (__main__.LaunchTests.test_allow_only_configured_host) ... ok
+test_distinct_passwords (__main__.LaunchTests.test_distinct_passwords) ... ok
+test_isolation (__main__.LaunchTests.test_isolation) ... ok
+test_model_flags (__main__.LaunchTests.test_model_flags) ... ok
+test_origin (__main__.LaunchTests.test_origin) ... ok
+test_own_model_stop (__main__.LaunchTests.test_own_model_stop) ... ok
+test_private_address (__main__.LaunchTests.test_private_address) ... ok
+test_reject_occupied (__main__.LaunchTests.test_reject_occupied) ... ok
+test_reuse_ready (__main__.LaunchTests.test_reuse_ready) ... Use a different password, at least 16 characters.
+Use a different password, at least 16 characters.
+Existing healthy model endpoint reused; it will not be stopped by this launcher.
+ok
+test_tunnel_real_http (__main__.LaunchTests.test_tunnel_real_http) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.630s
+
+OK
+
+Shell syntax and JavaScript syntax: OK.
+Model weights and clean system installation: not tested.

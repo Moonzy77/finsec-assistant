@@ -1,0 +1,54 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "seed_finding_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Seed Finding Ids",
+      "type": "array"
+    },
+    "proposed_tx_ids": {
+      "items": {
+        "maxLength": 64,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+        "type": "string"
+      },
+      "title": "Proposed Tx Ids",
+      "type": "array"
+    },
+    "confirmed_tx_ids": {
+      "items": {
+        "maxLength": 64,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+        "type": "string"
+      },
+      "title": "Confirmed Tx Ids",
+      "type": "array"
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "confirmed"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "basis_analysis_digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Basis Analysis Digest",
+      "type": "string"
+    }
+  },
+  "required": [
+    "seed_finding_ids",
+    "proposed_tx_ids",
+    "confirmed_tx_ids",
+    "status",
+    "basis_analysis_digest"
+  ],
+  "title": "Selection",
+  "type": "object"
+}

@@ -1,0 +1,254 @@
+{
+  "purpose": "calibration_only",
+  "generator": "1.1.0-candidate.1",
+  "engine": "architecture-reference-v1",
+  "datasets": [
+    {
+      "seed": 8001,
+      "n": 1000,
+      "sha256": "1e8a27d2841202fedb0193040acf8ed7ba408603e6b64d885e5ff3d6ff3782cc",
+      "actors": 52,
+      "pairs": 289,
+      "repeated_pairs": 164,
+      "episode_categories": {
+        "scenario_target": 33,
+        "ambiguous_business": 29
+      },
+      "review_items": {
+        "unmatched_scenario_target": 21,
+        "unmatched_prediction_or_duplicate": 51,
+        "ambiguous_business_exact": 11
+      },
+      "micro": {
+        "tp": 12,
+        "fp": 62,
+        "fn": 21,
+        "precision": 0.16216216216216217,
+        "recall": 0.36363636363636365,
+        "f1": 0.22429906542056074
+      },
+      "per_rule": {
+        "R-01": {
+          "tp": 4,
+          "fp": 20,
+          "fn": 1,
+          "precision": 0.16666666666666666,
+          "recall": 0.8,
+          "f1": 0.27586206896551724
+        },
+        "R-02": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "R-03": {
+          "tp": 3,
+          "fp": 21,
+          "fn": 3,
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2
+        },
+        "R-04": {
+          "tp": 3,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "R-05": {
+          "tp": 0,
+          "fp": 7,
+          "fn": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "R-07": {
+          "tp": 2,
+          "fp": 8,
+          "fn": 3,
+          "precision": 0.2,
+          "recall": 0.4,
+          "f1": 0.26666666666666666
+        }
+      }
+    },
+    {
+      "seed": 8002,
+      "n": 1000,
+      "sha256": "2a6d4f514c34746b5111051ad793d4bd17b271b16e653345d9a5e14fb8ae65f1",
+      "actors": 52,
+      "pairs": 322,
+      "repeated_pairs": 182,
+      "episode_categories": {
+        "scenario_target": 41,
+        "ambiguous_business": 33
+      },
+      "review_items": {
+        "unmatched_scenario_target": 24,
+        "unmatched_prediction_or_duplicate": 46,
+        "ambiguous_business_exact": 9
+      },
+      "micro": {
+        "tp": 17,
+        "fp": 55,
+        "fn": 24,
+        "precision": 0.2361111111111111,
+        "recall": 0.4146341463414634,
+        "f1": 0.3008849557522124
+      },
+      "per_rule": {
+        "R-01": {
+          "tp": 4,
+          "fp": 16,
+          "fn": 2,
+          "precision": 0.2,
+          "recall": 0.6666666666666666,
+          "f1": 0.3076923076923077
+        },
+        "R-02": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "R-03": {
+          "tp": 1,
+          "fp": 18,
+          "fn": 7,
+          "precision": 0.05263157894736842,
+          "recall": 0.125,
+          "f1": 0.07407407407407407
+        },
+        "R-04": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.5714285714285714,
+          "f1": 0.7272727272727273
+        },
+        "R-05": {
+          "tp": 1,
+          "fp": 9,
+          "fn": 5,
+          "precision": 0.1,
+          "recall": 0.16666666666666666,
+          "f1": 0.125
+        },
+        "R-07": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.4666666666666667,
+          "recall": 1.0,
+          "f1": 0.6363636363636364
+        }
+      }
+    },
+    {
+      "seed": 8003,
+      "n": 3000,
+      "sha256": "02a1e4bcb33dbf91d3e024448eed2cd5c91bf2a3fbbf31d7e3f8f7872d5083a2",
+      "actors": 132,
+      "pairs": 881,
+      "repeated_pairs": 443,
+      "episode_categories": {
+        "ambiguous_business": 87,
+        "scenario_target": 105
+      },
+      "review_items": {
+        "unmatched_scenario_target": 63,
+        "unmatched_prediction_or_duplicate": 149,
+        "ambiguous_business_exact": 22
+      },
+      "micro": {
+        "tp": 42,
+        "fp": 171,
+        "fn": 63,
+        "precision": 0.19718309859154928,
+        "recall": 0.4,
+        "f1": 0.2641509433962264
+      },
+      "per_rule": {
+        "R-01": {
+          "tp": 12,
+          "fp": 49,
+          "fn": 6,
+          "precision": 0.19672131147540983,
+          "recall": 0.6666666666666666,
+          "f1": 0.3037974683544304
+        },
+        "R-02": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 18,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "R-03": {
+          "tp": 7,
+          "fp": 56,
+          "fn": 10,
+          "precision": 0.1111111111111111,
+          "recall": 0.4117647058823529,
+          "f1": 0.175
+        },
+        "R-04": {
+          "tp": 14,
+          "fp": 12,
+          "fn": 4,
+          "precision": 0.5384615384615384,
+          "recall": 0.7777777777777778,
+          "f1": 0.6363636363636364
+        },
+        "R-05": {
+          "tp": 1,
+          "fp": 20,
+          "fn": 16,
+          "precision": 0.047619047619047616,
+          "recall": 0.058823529411764705,
+          "f1": 0.05263157894736842
+        },
+        "R-07": {
+          "tp": 8,
+          "fp": 19,
+          "fn": 9,
+          "precision": 0.2962962962962963,
+          "recall": 0.47058823529411764,
+          "f1": 0.36363636363636365
+        }
+      }
+    }
+  ],
+  "aggregate_diagnostic": {
+    "tp": 71,
+    "fp": 288,
+    "fn": 108,
+    "precision": 0.1977715877437326,
+    "recall": 0.39664804469273746,
+    "f1": 0.26394052044609667
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "анонимные",
+    "machine": "анонимные"
+  },
+  "legacy_FIN001_sha256": "9ae124a88ebdcf5b8562115122e08e63596e17db8daafb51739b9ab44faf46d0",
+  "legacy_FIN001_counts": {
+    "R-01": 9,
+    "R-02": 8,
+    "R-03": 21,
+    "R-04": 6,
+    "R-05": 7,
+    "R-07": 14
+  }
+}

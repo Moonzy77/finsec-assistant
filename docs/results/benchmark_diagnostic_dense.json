@@ -1,0 +1,77 @@
+{
+  "platform": "анонимные",
+  "python": "3.13.5",
+  "pydantic": "2.13.5",
+  "generator": "1.1.0-candidate.1",
+  "note": "Linux development environment; not target platform acceptance",
+  "n": 10000,
+  "sha256": "94d01a00b5f992797bffc5dd7618867ca6b8de27b1bc47a50ed01e1583dc6356",
+  "seconds": 1.069779574999984,
+  "status": "partial",
+  "rules": {
+    "R-01": {
+      "status": "complete",
+      "limits": [
+        "INSUFFICIENT_HISTORY"
+      ],
+      "diagnostics": {
+        "candidates": 10000,
+        "events": 0,
+        "links": 0
+      }
+    },
+    "R-02": {
+      "status": "complete",
+      "limits": [],
+      "diagnostics": {
+        "candidates": 3,
+        "events": 3,
+        "links": 60000
+      }
+    },
+    "R-03": {
+      "status": "partial",
+      "limits": [
+        "EVENT_LIMIT"
+      ],
+      "diagnostics": {
+        "candidates": 1002,
+        "events": 1000,
+        "links": 12000
+      }
+    },
+    "R-04": {
+      "status": "partial",
+      "limits": [
+        "EVENT_LIMIT"
+      ],
+      "diagnostics": {
+        "candidates": 1003,
+        "events": 1000,
+        "links": 19000
+      }
+    },
+    "R-05": {
+      "status": "complete",
+      "limits": [
+        "INSUFFICIENT_HISTORY"
+      ],
+      "diagnostics": {
+        "candidates": 10000,
+        "events": 0,
+        "links": 0
+      }
+    },
+    "R-07": {
+      "status": "partial",
+      "limits": [
+        "LINK_LIMIT"
+      ],
+      "diagnostics": {
+        "candidates": 2,
+        "events": 1,
+        "links": 16670
+      }
+    }
+  }
+}

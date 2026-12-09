@@ -1,0 +1,138 @@
+{
+  "dataset_sha256": "ab3a67acbc42fdc942e3358306d75eac50aa8ab43b2da2d9af5ca664bb07b108",
+  "episodes": [
+    {
+      "category": "scenario_target",
+      "episode_id": "E000001",
+      "rationale": "Связанный оборот по замкнутому расчётному контуру; назначение требует проверки.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000008",
+        "T000014",
+        "T000078",
+        "T000080"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000002",
+      "rationale": "Сверка взаимных обязательств и возврат по цепочке; сам цикл не доказывает нарушение.",
+      "review_status": "pending",
+      "rule_id": "R-04",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000007",
+        "T000010",
+        "T000026"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000003",
+      "rationale": "Штатная пакетная обработка счетов в конце расчётного периода.",
+      "review_status": "pending",
+      "rule_id": "R-05",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000002",
+        "T000051",
+        "T000065",
+        "T000067",
+        "T000087",
+        "T000097",
+        "T000100"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000004",
+      "rationale": "Договорный график частичных платежей; требуется отличать сигнал от правомерности.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000048",
+        "T000059"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000005",
+      "rationale": "Один счёт оплачен частями; основания графика не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000052",
+        "T000053",
+        "T000070"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000006",
+      "rationale": "Разные периодические счета с одинаковым тарифом.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000016",
+        "T000035"
+      ]
+    },
+    {
+      "category": "ambiguous_business",
+      "episode_id": "E000007",
+      "rationale": "Агент перечисляет поставщику средства за вычетом комиссии; законный контекст возможен.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000028",
+        "T000060"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000008",
+      "rationale": "Отдельная капитальная закупка на фоне текущих расходов; признак, не обвинение.",
+      "review_status": "pending",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000045"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000009",
+      "rationale": "Связанный расчёт с последующим платежом; экономическое основание неизвестно.",
+      "review_status": "pending",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000054",
+        "T000086"
+      ]
+    },
+    {
+      "category": "scenario_target",
+      "episode_id": "E000010",
+      "rationale": "В сценарии одна заявка проведена повторно; первичные документы не представлены.",
+      "review_status": "pending",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000083",
+        "T000094"
+      ]
+    }
+  ],
+  "notes": "Сценарные события и неоднозначные ситуации требуют независимого просмотра. Не считать остальные операции заведомо безопасными.",
+  "purpose": "calibration_only",
+  "seed": 1021,
+  "size": 100,
+  "status": "pending_independent_review"
+}

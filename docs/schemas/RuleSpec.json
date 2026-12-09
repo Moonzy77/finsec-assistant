@@ -1,0 +1,255 @@
+{
+  "$defs": {
+    "R01Params": {
+      "additionalProperties": false,
+      "properties": {
+        "history_seconds": {
+          "default": 2592000,
+          "exclusiveMinimum": 0,
+          "title": "History Seconds",
+          "type": "integer"
+        },
+        "min_history": {
+          "default": 5,
+          "exclusiveMinimum": 0,
+          "title": "Min History",
+          "type": "integer"
+        },
+        "multiplier": {
+          "default": 5,
+          "exclusiveMinimum": 0,
+          "title": "Multiplier",
+          "type": "integer"
+        },
+        "min_minor": {
+          "default": 10000000,
+          "exclusiveMinimum": 0,
+          "title": "Min Minor",
+          "type": "integer"
+        }
+      },
+      "title": "R01Params",
+      "type": "object"
+    },
+    "R02Params": {
+      "additionalProperties": false,
+      "properties": {
+        "window_seconds": {
+          "default": 86400,
+          "exclusiveMinimum": 0,
+          "title": "Window Seconds",
+          "type": "integer"
+        },
+        "min_count": {
+          "default": 3,
+          "exclusiveMinimum": 0,
+          "title": "Min Count",
+          "type": "integer"
+        },
+        "individual_lt_minor": {
+          "default": 10000000,
+          "exclusiveMinimum": 0,
+          "title": "Individual Lt Minor",
+          "type": "integer"
+        },
+        "total_min_minor": {
+          "default": 10000000,
+          "exclusiveMinimum": 0,
+          "title": "Total Min Minor",
+          "type": "integer"
+        }
+      },
+      "title": "R02Params",
+      "type": "object"
+    },
+    "R03Params": {
+      "additionalProperties": false,
+      "properties": {
+        "window_seconds": {
+          "default": 86400,
+          "exclusiveMinimum": 0,
+          "title": "Window Seconds",
+          "type": "integer"
+        },
+        "min_minor": {
+          "default": 1000000,
+          "exclusiveMinimum": 0,
+          "title": "Min Minor",
+          "type": "integer"
+        },
+        "tolerance": {
+          "$ref": "#/$defs/Ratio",
+          "default": {
+            "numerator": 1,
+            "denominator": 10
+          }
+        }
+      },
+      "title": "R03Params",
+      "type": "object"
+    },
+    "R04Params": {
+      "additionalProperties": false,
+      "properties": {
+        "window_seconds": {
+          "default": 259200,
+          "exclusiveMinimum": 0,
+          "title": "Window Seconds",
+          "type": "integer"
+        },
+        "min_minor": {
+          "default": 1000000,
+          "exclusiveMinimum": 0,
+          "title": "Min Minor",
+          "type": "integer"
+        },
+        "tolerance": {
+          "$ref": "#/$defs/Ratio",
+          "default": {
+            "numerator": 1,
+            "denominator": 5
+          }
+        }
+      },
+      "title": "R04Params",
+      "type": "object"
+    },
+    "R05Params": {
+      "additionalProperties": false,
+      "properties": {
+        "window_seconds": {
+          "default": 3600,
+          "exclusiveMinimum": 0,
+          "title": "Window Seconds",
+          "type": "integer"
+        },
+        "baseline_days": {
+          "default": 7,
+          "exclusiveMinimum": 0,
+          "title": "Baseline Days",
+          "type": "integer"
+        },
+        "history_seconds": {
+          "default": 691200,
+          "exclusiveMinimum": 0,
+          "title": "History Seconds",
+          "type": "integer"
+        },
+        "min_history": {
+          "default": 10,
+          "exclusiveMinimum": 0,
+          "title": "Min History",
+          "type": "integer"
+        },
+        "min_count": {
+          "default": 5,
+          "exclusiveMinimum": 0,
+          "title": "Min Count",
+          "type": "integer"
+        },
+        "multiplier": {
+          "default": 3,
+          "exclusiveMinimum": 0,
+          "title": "Multiplier",
+          "type": "integer"
+        }
+      },
+      "title": "R05Params",
+      "type": "object"
+    },
+    "R07Params": {
+      "additionalProperties": false,
+      "properties": {
+        "window_seconds": {
+          "default": 172800,
+          "exclusiveMinimum": 0,
+          "title": "Window Seconds",
+          "type": "integer"
+        },
+        "min_count": {
+          "default": 2,
+          "exclusiveMinimum": 0,
+          "title": "Min Count",
+          "type": "integer"
+        }
+      },
+      "title": "R07Params",
+      "type": "object"
+    },
+    "Ratio": {
+      "additionalProperties": false,
+      "properties": {
+        "numerator": {
+          "title": "Numerator",
+          "type": "integer"
+        },
+        "denominator": {
+          "exclusiveMinimum": 0,
+          "title": "Denominator",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator"
+      ],
+      "title": "Ratio",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "rule_id": {
+      "enum": [
+        "R-01",
+        "R-02",
+        "R-03",
+        "R-04",
+        "R-05",
+        "R-07"
+      ],
+      "title": "Rule Id",
+      "type": "string"
+    },
+    "version": {
+      "default": "1.0.0",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "title": "Version",
+      "type": "string"
+    },
+    "enabled": {
+      "default": true,
+      "title": "Enabled",
+      "type": "boolean"
+    },
+    "parameters": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/R01Params"
+        },
+        {
+          "$ref": "#/$defs/R02Params"
+        },
+        {
+          "$ref": "#/$defs/R03Params"
+        },
+        {
+          "$ref": "#/$defs/R04Params"
+        },
+        {
+          "$ref": "#/$defs/R05Params"
+        },
+        {
+          "$ref": "#/$defs/R07Params"
+        }
+      ],
+      "title": "Parameters"
+    }
+  },
+  "required": [
+    "rule_id",
+    "parameters"
+  ],
+  "title": "RuleSpec",
+  "type": "object"
+}

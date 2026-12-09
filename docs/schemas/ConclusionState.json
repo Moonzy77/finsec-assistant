@@ -1,0 +1,413 @@
+{
+  "$defs": {
+    "Conclusion": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "explanations": {
+          "items": {
+            "$ref": "#/$defs/Explanation"
+          },
+          "maxItems": 6,
+          "title": "Explanations",
+          "type": "array"
+        },
+        "summary": {
+          "$ref": "#/$defs/Interpretation"
+        },
+        "hypotheses": {
+          "items": {
+            "$ref": "#/$defs/Hypothesis"
+          },
+          "maxItems": 4,
+          "title": "Hypotheses",
+          "type": "array"
+        },
+        "alternatives": {
+          "items": {
+            "$ref": "#/$defs/Hypothesis"
+          },
+          "maxItems": 4,
+          "title": "Alternatives",
+          "type": "array"
+        },
+        "missing_information": {
+          "items": {
+            "$ref": "#/$defs/Interpretation"
+          },
+          "maxItems": 5,
+          "title": "Missing Information",
+          "type": "array"
+        },
+        "recommendations": {
+          "items": {
+            "$ref": "#/$defs/Recommendation"
+          },
+          "maxItems": 5,
+          "minItems": 1,
+          "title": "Recommendations",
+          "type": "array"
+        },
+        "limitations": {
+          "items": {
+            "$ref": "#/$defs/Limitation"
+          },
+          "maxItems": 5,
+          "title": "Limitations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "schema_version",
+        "explanations",
+        "summary",
+        "hypotheses",
+        "alternatives",
+        "missing_information",
+        "recommendations",
+        "limitations"
+      ],
+      "title": "Conclusion",
+      "type": "object"
+    },
+    "Explanation": {
+      "additionalProperties": false,
+      "properties": {
+        "finding_ref": {
+          "pattern": "^F[0-9]{3}$",
+          "title": "Finding Ref",
+          "type": "string"
+        },
+        "fact_refs": {
+          "items": {
+            "pattern": "^K[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Fact Refs",
+          "type": "array"
+        },
+        "text": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "finding_ref",
+        "fact_refs",
+        "text"
+      ],
+      "title": "Explanation",
+      "type": "object"
+    },
+    "Hypothesis": {
+      "additionalProperties": false,
+      "properties": {
+        "fact_refs": {
+          "items": {
+            "pattern": "^K[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Fact Refs",
+          "type": "array"
+        },
+        "finding_refs": {
+          "items": {
+            "pattern": "^F[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "title": "Finding Refs",
+          "type": "array"
+        },
+        "text": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "caveat": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Caveat",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fact_refs",
+        "finding_refs",
+        "text",
+        "caveat"
+      ],
+      "title": "Hypothesis",
+      "type": "object"
+    },
+    "Interpretation": {
+      "additionalProperties": false,
+      "properties": {
+        "fact_refs": {
+          "items": {
+            "pattern": "^K[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Fact Refs",
+          "type": "array"
+        },
+        "finding_refs": {
+          "items": {
+            "pattern": "^F[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "title": "Finding Refs",
+          "type": "array"
+        },
+        "text": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fact_refs",
+        "finding_refs",
+        "text"
+      ],
+      "title": "Interpretation",
+      "type": "object"
+    },
+    "Limitation": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "fact_refs": {
+          "items": {
+            "pattern": "^K[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Fact Refs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "fact_refs"
+      ],
+      "title": "Limitation",
+      "type": "object"
+    },
+    "Recommendation": {
+      "additionalProperties": false,
+      "properties": {
+        "fact_refs": {
+          "items": {
+            "pattern": "^K[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Fact Refs",
+          "type": "array"
+        },
+        "finding_refs": {
+          "items": {
+            "pattern": "^F[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "title": "Finding Refs",
+          "type": "array"
+        },
+        "text": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "rationale": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Rationale",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fact_refs",
+        "finding_refs",
+        "text",
+        "rationale"
+      ],
+      "title": "Recommendation",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "status": {
+      "default": "not_requested",
+      "enum": [
+        "not_requested",
+        "running",
+        "valid",
+        "failed",
+        "stale"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "materials_digest": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Materials Digest"
+    },
+    "context_digest": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Context Digest"
+    },
+    "context_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Context Version"
+    },
+    "schema_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Schema Version"
+    },
+    "prompt_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Prompt Version"
+    },
+    "attempt_count": {
+      "default": 0,
+      "maximum": 2,
+      "minimum": 0,
+      "title": "Attempt Count",
+      "type": "integer"
+    },
+    "attempt_outcomes": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 2,
+      "title": "Attempt Outcomes",
+      "type": "array"
+    },
+    "elapsed_ms": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Elapsed Ms"
+    },
+    "error_code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Error Code"
+    },
+    "generated_at": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Generated At"
+    },
+    "backend": {
+      "anyOf": [
+        {
+          "const": "llama.cpp-loopback",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Backend"
+    },
+    "payload": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Conclusion"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "title": "ConclusionState",
+  "type": "object"
+}

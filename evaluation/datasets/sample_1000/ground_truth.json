@@ -1,0 +1,1203 @@
+{
+  "dataset_sha256": "470167e250ef536c7cdbbe259f8879d099cbbc564eb975ba3744ec5daa66f9bc",
+  "events": [
+    {
+      "event_id": "E000001",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000396"
+      ]
+    },
+    {
+      "event_id": "E000002",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000664",
+        "T000967",
+        "T000992"
+      ]
+    },
+    {
+      "event_id": "E000004",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000389",
+        "T000893"
+      ]
+    },
+    {
+      "event_id": "E000005",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000284",
+        "T000596",
+        "T000599",
+        "T000754",
+        "T000789"
+      ]
+    },
+    {
+      "event_id": "E000007",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000117",
+        "T000138",
+        "T000147",
+        "T000210",
+        "T000291",
+        "T000314",
+        "T000393",
+        "T000520",
+        "T000524",
+        "T000663",
+        "T000720",
+        "T000726"
+      ]
+    },
+    {
+      "event_id": "E000008",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000124",
+        "T000304",
+        "T000682"
+      ]
+    },
+    {
+      "event_id": "E000012",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000507",
+        "T000600",
+        "T000642",
+        "T000942"
+      ]
+    },
+    {
+      "event_id": "E000014",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000756"
+      ]
+    },
+    {
+      "event_id": "E000015",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000231",
+        "T000594",
+        "T000765"
+      ]
+    },
+    {
+      "event_id": "E000016",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000151",
+        "T000536"
+      ]
+    },
+    {
+      "event_id": "E000017",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000228",
+        "T000355",
+        "T000403",
+        "T000799",
+        "T000926"
+      ]
+    },
+    {
+      "event_id": "E000019",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000119",
+        "T000211"
+      ]
+    },
+    {
+      "event_id": "E000023",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000300",
+        "T000339",
+        "T000604",
+        "T000670"
+      ]
+    },
+    {
+      "event_id": "E000024",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000444",
+        "T000447",
+        "T000591",
+        "T000840"
+      ]
+    },
+    {
+      "event_id": "E000025",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000034",
+        "T000118",
+        "T000326",
+        "T000366",
+        "T000549",
+        "T000587",
+        "T000656",
+        "T000839",
+        "T000844",
+        "T000900",
+        "T000924"
+      ]
+    },
+    {
+      "event_id": "E000027",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000250"
+      ]
+    },
+    {
+      "event_id": "E000029",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000049",
+        "T000995"
+      ]
+    },
+    {
+      "event_id": "E000032",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000265",
+        "T000486"
+      ]
+    },
+    {
+      "event_id": "E000035",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000410",
+        "T000492",
+        "T000711"
+      ]
+    },
+    {
+      "event_id": "E000038",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000047",
+        "T000704"
+      ]
+    },
+    {
+      "event_id": "E000040",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000066",
+        "T000435",
+        "T000471",
+        "T000478",
+        "T000584",
+        "T000772",
+        "T000898",
+        "T000911",
+        "T000960"
+      ]
+    },
+    {
+      "event_id": "E000042",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000011"
+      ]
+    },
+    {
+      "event_id": "E000043",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000026",
+        "T000199",
+        "T000222",
+        "T000923"
+      ]
+    },
+    {
+      "event_id": "E000044",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000757",
+        "T000950"
+      ]
+    },
+    {
+      "event_id": "E000046",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000036",
+        "T000731",
+        "T000824"
+      ]
+    },
+    {
+      "event_id": "E000047",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000074",
+        "T000084",
+        "T000369",
+        "T000686",
+        "T000707",
+        "T000798"
+      ]
+    },
+    {
+      "event_id": "E000049",
+      "rule_id": "R-03",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000449",
+        "T000975"
+      ]
+    },
+    {
+      "event_id": "E000050",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000320",
+        "T000832",
+        "T000919"
+      ]
+    },
+    {
+      "event_id": "E000052",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000488",
+        "T000715"
+      ]
+    },
+    {
+      "event_id": "E000053",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000652"
+      ]
+    },
+    {
+      "event_id": "E000056",
+      "rule_id": "R-02",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000535",
+        "T000812"
+      ]
+    },
+    {
+      "event_id": "E000058",
+      "rule_id": "R-04",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000462",
+        "T000680",
+        "T000774",
+        "T000782"
+      ]
+    },
+    {
+      "event_id": "E000059",
+      "rule_id": "R-05",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000087",
+        "T000105",
+        "T000817"
+      ]
+    },
+    {
+      "event_id": "E000061",
+      "rule_id": "R-01",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000196"
+      ]
+    },
+    {
+      "event_id": "E000062",
+      "rule_id": "R-07",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000089",
+        "T000136",
+        "T000253"
+      ]
+    }
+  ],
+  "generator_version": "1.1.0-candidate.1",
+  "labeling_policy": "scenario_intent_candidate_v1",
+  "notes": "Предварительные метки сценариев, не независимо подтверждённая разметка и не метки преступления. Случайные пересечения подлежат отдельной проверке.",
+  "scenario_manifest": [
+    {
+      "episode_id": "E000001",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000099",
+        "T000309",
+        "T000373",
+        "T000396",
+        "T000436",
+        "T000450",
+        "T000542",
+        "T000972"
+      ]
+    },
+    {
+      "episode_id": "E000002",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000664",
+        "T000967",
+        "T000992"
+      ]
+    },
+    {
+      "episode_id": "E000003",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000576",
+        "T000827"
+      ]
+    },
+    {
+      "episode_id": "E000004",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000389",
+        "T000893"
+      ]
+    },
+    {
+      "episode_id": "E000005",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000284",
+        "T000596",
+        "T000599",
+        "T000754",
+        "T000789"
+      ]
+    },
+    {
+      "episode_id": "E000006",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000179",
+        "T000532",
+        "T000962"
+      ]
+    },
+    {
+      "episode_id": "E000007",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000040",
+        "T000117",
+        "T000138",
+        "T000147",
+        "T000148",
+        "T000163",
+        "T000210",
+        "T000218",
+        "T000281",
+        "T000291",
+        "T000314",
+        "T000345",
+        "T000393",
+        "T000401",
+        "T000428",
+        "T000452",
+        "T000458",
+        "T000520",
+        "T000524",
+        "T000552",
+        "T000617",
+        "T000663",
+        "T000693",
+        "T000720",
+        "T000726",
+        "T000740",
+        "T000769",
+        "T000804",
+        "T000814",
+        "T000854",
+        "T000894",
+        "T000906",
+        "T000932"
+      ]
+    },
+    {
+      "episode_id": "E000008",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000124",
+        "T000304",
+        "T000682"
+      ]
+    },
+    {
+      "episode_id": "E000009",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000044",
+        "T000545",
+        "T000709"
+      ]
+    },
+    {
+      "episode_id": "E000010",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000282",
+        "T000703"
+      ]
+    },
+    {
+      "episode_id": "E000011",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000013",
+        "T000039",
+        "T000054",
+        "T000131",
+        "T000180",
+        "T000198",
+        "T000239",
+        "T000261",
+        "T000276",
+        "T000308",
+        "T000313",
+        "T000344",
+        "T000368",
+        "T000433",
+        "T000495",
+        "T000503",
+        "T000658",
+        "T000671",
+        "T000714",
+        "T000825",
+        "T000858",
+        "T000890",
+        "T000907",
+        "T000937"
+      ]
+    },
+    {
+      "episode_id": "E000012",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000507",
+        "T000600",
+        "T000642",
+        "T000942"
+      ]
+    },
+    {
+      "episode_id": "E000013",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000001",
+        "T000185",
+        "T000718"
+      ]
+    },
+    {
+      "episode_id": "E000014",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000030",
+        "T000288",
+        "T000409",
+        "T000639",
+        "T000756",
+        "T000945"
+      ]
+    },
+    {
+      "episode_id": "E000015",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000231",
+        "T000594",
+        "T000765"
+      ]
+    },
+    {
+      "episode_id": "E000016",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000151",
+        "T000536"
+      ]
+    },
+    {
+      "episode_id": "E000017",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000048",
+        "T000142",
+        "T000190",
+        "T000193",
+        "T000228",
+        "T000243",
+        "T000246",
+        "T000338",
+        "T000350",
+        "T000355",
+        "T000356",
+        "T000374",
+        "T000403",
+        "T000421",
+        "T000510",
+        "T000626",
+        "T000799",
+        "T000895",
+        "T000926",
+        "T000954"
+      ]
+    },
+    {
+      "episode_id": "E000018",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000103",
+        "T000167",
+        "T000237",
+        "T000251",
+        "T000316",
+        "T000407",
+        "T000481",
+        "T000498",
+        "T000521",
+        "T000563",
+        "T000581",
+        "T000586",
+        "T000643",
+        "T000784",
+        "T000860",
+        "T000886",
+        "T000914",
+        "T000983"
+      ]
+    },
+    {
+      "episode_id": "E000019",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000119",
+        "T000211"
+      ]
+    },
+    {
+      "episode_id": "E000020",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000543",
+        "T000577",
+        "T000876"
+      ]
+    },
+    {
+      "episode_id": "E000021",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000015",
+        "T000511",
+        "T000850"
+      ]
+    },
+    {
+      "episode_id": "E000022",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000153",
+        "T000737"
+      ]
+    },
+    {
+      "episode_id": "E000023",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000300",
+        "T000339",
+        "T000604",
+        "T000670"
+      ]
+    },
+    {
+      "episode_id": "E000024",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000444",
+        "T000447",
+        "T000591",
+        "T000840"
+      ]
+    },
+    {
+      "episode_id": "E000025",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000034",
+        "T000050",
+        "T000118",
+        "T000135",
+        "T000137",
+        "T000216",
+        "T000257",
+        "T000326",
+        "T000366",
+        "T000549",
+        "T000568",
+        "T000587",
+        "T000656",
+        "T000660",
+        "T000751",
+        "T000763",
+        "T000839",
+        "T000844",
+        "T000900",
+        "T000913",
+        "T000924"
+      ]
+    },
+    {
+      "episode_id": "E000026",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000021",
+        "T000058",
+        "T000154",
+        "T000165",
+        "T000188",
+        "T000213",
+        "T000226",
+        "T000259",
+        "T000307",
+        "T000348",
+        "T000425",
+        "T000539",
+        "T000674",
+        "T000730",
+        "T000800",
+        "T000971",
+        "T000997"
+      ]
+    },
+    {
+      "episode_id": "E000027",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000086",
+        "T000250",
+        "T000268",
+        "T000459",
+        "T000808"
+      ]
+    },
+    {
+      "episode_id": "E000028",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000125",
+        "T000432",
+        "T000641"
+      ]
+    },
+    {
+      "episode_id": "E000029",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000049",
+        "T000995"
+      ]
+    },
+    {
+      "episode_id": "E000030",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000220",
+        "T000994"
+      ]
+    },
+    {
+      "episode_id": "E000031",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000101",
+        "T000182",
+        "T000467"
+      ]
+    },
+    {
+      "episode_id": "E000032",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000265",
+        "T000486"
+      ]
+    },
+    {
+      "episode_id": "E000033",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000020",
+        "T000479"
+      ]
+    },
+    {
+      "episode_id": "E000034",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000064",
+        "T000114",
+        "T000601"
+      ]
+    },
+    {
+      "episode_id": "E000035",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000410",
+        "T000492",
+        "T000711"
+      ]
+    },
+    {
+      "episode_id": "E000036",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000113",
+        "T000127",
+        "T000162",
+        "T000201",
+        "T000391",
+        "T000416",
+        "T000451",
+        "T000472",
+        "T000525",
+        "T000547",
+        "T000608",
+        "T000649",
+        "T000661",
+        "T000691",
+        "T000797",
+        "T000807",
+        "T000809",
+        "T000920",
+        "T000933",
+        "T000969",
+        "T000978",
+        "T000980"
+      ]
+    },
+    {
+      "episode_id": "E000037",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000379",
+        "T000616"
+      ]
+    },
+    {
+      "episode_id": "E000038",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000047",
+        "T000704"
+      ]
+    },
+    {
+      "episode_id": "E000039",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000160",
+        "T000628",
+        "T000880"
+      ]
+    },
+    {
+      "episode_id": "E000040",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000061",
+        "T000066",
+        "T000106",
+        "T000139",
+        "T000329",
+        "T000332",
+        "T000435",
+        "T000469",
+        "T000471",
+        "T000478",
+        "T000499",
+        "T000553",
+        "T000560",
+        "T000584",
+        "T000598",
+        "T000607",
+        "T000619",
+        "T000692",
+        "T000721",
+        "T000733",
+        "T000748",
+        "T000772",
+        "T000777",
+        "T000822",
+        "T000859",
+        "T000898",
+        "T000911",
+        "T000960"
+      ]
+    },
+    {
+      "episode_id": "E000041",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000790",
+        "T000915"
+      ]
+    },
+    {
+      "episode_id": "E000042",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000011",
+        "T000330",
+        "T000705",
+        "T000781",
+        "T000801",
+        "T000803",
+        "T000811",
+        "T000875",
+        "T000993"
+      ]
+    },
+    {
+      "episode_id": "E000043",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000026",
+        "T000199",
+        "T000222",
+        "T000923"
+      ]
+    },
+    {
+      "episode_id": "E000044",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000757",
+        "T000950"
+      ]
+    },
+    {
+      "episode_id": "E000045",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000035",
+        "T000059",
+        "T000092",
+        "T000107",
+        "T000149",
+        "T000192",
+        "T000206",
+        "T000286",
+        "T000295",
+        "T000419",
+        "T000434",
+        "T000456",
+        "T000530",
+        "T000570",
+        "T000574",
+        "T000580",
+        "T000583",
+        "T000625",
+        "T000650",
+        "T000655",
+        "T000712",
+        "T000743",
+        "T000767",
+        "T000783",
+        "T000785",
+        "T000830",
+        "T000842",
+        "T000852",
+        "T000856",
+        "T000947",
+        "T000982"
+      ]
+    },
+    {
+      "episode_id": "E000046",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000036",
+        "T000731",
+        "T000824"
+      ]
+    },
+    {
+      "episode_id": "E000047",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000071",
+        "T000074",
+        "T000084",
+        "T000088",
+        "T000095",
+        "T000123",
+        "T000150",
+        "T000184",
+        "T000195",
+        "T000296",
+        "T000331",
+        "T000340",
+        "T000369",
+        "T000378",
+        "T000550",
+        "T000593",
+        "T000686",
+        "T000707",
+        "T000749",
+        "T000798",
+        "T000887",
+        "T000939",
+        "T000940"
+      ]
+    },
+    {
+      "episode_id": "E000048",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000541",
+        "T000729"
+      ]
+    },
+    {
+      "episode_id": "E000049",
+      "scenario_id": "settlement_chain",
+      "transaction_ids": [
+        "T000449",
+        "T000975"
+      ]
+    },
+    {
+      "episode_id": "E000050",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000320",
+        "T000832",
+        "T000919"
+      ]
+    },
+    {
+      "episode_id": "E000051",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000096",
+        "T000439",
+        "T000620",
+        "T000845"
+      ]
+    },
+    {
+      "episode_id": "E000052",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000488",
+        "T000715"
+      ]
+    },
+    {
+      "episode_id": "E000053",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000005",
+        "T000126",
+        "T000128",
+        "T000204",
+        "T000311",
+        "T000502",
+        "T000652",
+        "T000787",
+        "T000806",
+        "T000864",
+        "T000873",
+        "T000943",
+        "T000999"
+      ]
+    },
+    {
+      "episode_id": "E000054",
+      "scenario_id": "regular_installments",
+      "transaction_ids": [
+        "T000278",
+        "T000319",
+        "T000476",
+        "T000826"
+      ]
+    },
+    {
+      "episode_id": "E000055",
+      "scenario_id": "recurring_invoice",
+      "transaction_ids": [
+        "T000232",
+        "T000508",
+        "T000925"
+      ]
+    },
+    {
+      "episode_id": "E000056",
+      "scenario_id": "staged_invoice",
+      "transaction_ids": [
+        "T000535",
+        "T000812"
+      ]
+    },
+    {
+      "episode_id": "E000057",
+      "scenario_id": "refund_chain",
+      "transaction_ids": [
+        "T000051",
+        "T000052",
+        "T000359"
+      ]
+    },
+    {
+      "episode_id": "E000058",
+      "scenario_id": "circular_accounts",
+      "transaction_ids": [
+        "T000462",
+        "T000680",
+        "T000774",
+        "T000782"
+      ]
+    },
+    {
+      "episode_id": "E000059",
+      "scenario_id": "exceptional_batch",
+      "transaction_ids": [
+        "T000041",
+        "T000043",
+        "T000081",
+        "T000087",
+        "T000105",
+        "T000130",
+        "T000155",
+        "T000248",
+        "T000321",
+        "T000394",
+        "T000429",
+        "T000533",
+        "T000744",
+        "T000817",
+        "T000904",
+        "T000961"
+      ]
+    },
+    {
+      "episode_id": "E000060",
+      "scenario_id": "routine_batch",
+      "transaction_ids": [
+        "T000025",
+        "T000042",
+        "T000085",
+        "T000112",
+        "T000161",
+        "T000266",
+        "T000283",
+        "T000328",
+        "T000381",
+        "T000412",
+        "T000415",
+        "T000446",
+        "T000505",
+        "T000523",
+        "T000537",
+        "T000579",
+        "T000640",
+        "T000681",
+        "T000696",
+        "T000739",
+        "T000788",
+        "T000795",
+        "T000857",
+        "T000896",
+        "T000910",
+        "T000973",
+        "T000996"
+      ]
+    },
+    {
+      "episode_id": "E000061",
+      "scenario_id": "large_invoice",
+      "transaction_ids": [
+        "T000196",
+        "T000420",
+        "T000455",
+        "T000917"
+      ]
+    },
+    {
+      "episode_id": "E000062",
+      "scenario_id": "duplicate_invoice",
+      "transaction_ids": [
+        "T000089",
+        "T000136",
+        "T000253"
+      ]
+    },
+    {
+      "episode_id": "E000063",
+      "scenario_id": "agent_settlement",
+      "transaction_ids": [
+        "T000233",
+        "T000871"
+      ]
+    }
+  ],
+  "schema_version": "1.0",
+  "seed": 1921
+}

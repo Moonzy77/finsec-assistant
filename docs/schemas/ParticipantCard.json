@@ -1,0 +1,88 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "participant_id": {
+      "maxLength": 64,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+      "title": "Participant Id",
+      "type": "string"
+    },
+    "name_variants": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Name Variants",
+      "type": "array"
+    },
+    "scope": {
+      "enum": [
+        "dataset",
+        "selection"
+      ],
+      "title": "Scope",
+      "type": "string"
+    },
+    "in_count": {
+      "minimum": 0,
+      "title": "In Count",
+      "type": "integer"
+    },
+    "out_count": {
+      "minimum": 0,
+      "title": "Out Count",
+      "type": "integer"
+    },
+    "in_minor": {
+      "minimum": 0,
+      "title": "In Minor",
+      "type": "integer"
+    },
+    "out_minor": {
+      "minimum": 0,
+      "title": "Out Minor",
+      "type": "integer"
+    },
+    "counterparties": {
+      "items": {
+        "maxLength": 64,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+        "type": "string"
+      },
+      "title": "Counterparties",
+      "type": "array"
+    },
+    "transaction_ids": {
+      "items": {
+        "maxLength": 64,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+        "type": "string"
+      },
+      "title": "Transaction Ids",
+      "type": "array"
+    },
+    "finding_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Finding Ids",
+      "type": "array"
+    }
+  },
+  "required": [
+    "participant_id",
+    "name_variants",
+    "scope",
+    "in_count",
+    "out_count",
+    "in_minor",
+    "out_minor",
+    "counterparties",
+    "transaction_ids",
+    "finding_ids"
+  ],
+  "title": "ParticipantCard",
+  "type": "object"
+}

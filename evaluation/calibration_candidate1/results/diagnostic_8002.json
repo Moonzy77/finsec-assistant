@@ -1,0 +1,832 @@
+{
+  "purpose": "diagnostic_only_not_acceptance",
+  "dataset_sha256": "2a6d4f514c34746b5111051ad793d4bd17b271b16e653345d9a5e14fb8ae65f1",
+  "engine_id": "architecture-reference-v1",
+  "label_status": "pending_independent_review",
+  "per_rule": {
+    "R-01": {
+      "tp": 4,
+      "fp": 16,
+      "fn": 2,
+      "precision": 0.2,
+      "recall": 0.6666666666666666,
+      "f1": 0.3076923076923077
+    },
+    "R-02": {
+      "tp": 0,
+      "fp": 4,
+      "fn": 7,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "R-03": {
+      "tp": 1,
+      "fp": 18,
+      "fn": 7,
+      "precision": 0.05263157894736842,
+      "recall": 0.125,
+      "f1": 0.07407407407407407
+    },
+    "R-04": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.5714285714285714,
+      "f1": 0.7272727272727273
+    },
+    "R-05": {
+      "tp": 1,
+      "fp": 9,
+      "fn": 5,
+      "precision": 0.1,
+      "recall": 0.16666666666666666,
+      "f1": 0.125
+    },
+    "R-07": {
+      "tp": 7,
+      "fp": 8,
+      "fn": 0,
+      "precision": 0.4666666666666667,
+      "recall": 1.0,
+      "f1": 0.6363636363636364
+    }
+  },
+  "micro": {
+    "tp": 17,
+    "fp": 55,
+    "fn": 24,
+    "precision": 0.2361111111111111,
+    "recall": 0.4146341463414634,
+    "f1": 0.3008849557522124
+  },
+  "duplicate_predictions": 0,
+  "review_items": [
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000121"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000521"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000045"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000281"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000284"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000330"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000371"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000437"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000449"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000459"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000540"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000590"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000658"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000683"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000822"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000871"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000875"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000965"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000041",
+        "T000399",
+        "T000519",
+        "T000637"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000087",
+        "T000243",
+        "T000340",
+        "T000545",
+        "T000658"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000182",
+        "T000426",
+        "T000581",
+        "T000811",
+        "T000933"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000206",
+        "T000667",
+        "T000896",
+        "T000991"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000234",
+        "T000300",
+        "T000382"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000342",
+        "T000494",
+        "T000643"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000371",
+        "T000449",
+        "T000842"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000102",
+        "T000930",
+        "T000976"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000240",
+        "T000314",
+        "T000539"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000460",
+        "T000465",
+        "T000645"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000722",
+        "T000728",
+        "T000953"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000142",
+        "T000540"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000174",
+        "T000702"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000295",
+        "T000971"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000296",
+        "T000490"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000358",
+        "T000810"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000417",
+        "T000590"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000477",
+        "T000783"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000036",
+        "T000058"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000045",
+        "T000642"
+      ],
+      "kind": "ambiguous_business_exact",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000061",
+        "T000521"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000092",
+        "T000262"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000116",
+        "T000362"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000122",
+        "T000536"
+      ],
+      "kind": "ambiguous_business_exact",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000139",
+        "T000995"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000157",
+        "T000198"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000198",
+        "T000683"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000210",
+        "T000453"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000307",
+        "T000453"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000328",
+        "T000516"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000328",
+        "T000565"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000384",
+        "T000523"
+      ],
+      "kind": "ambiguous_business_exact",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000565",
+        "T000828"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000589",
+        "T000758"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000666",
+        "T000948"
+      ],
+      "kind": "ambiguous_business_exact",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000758",
+        "T000965"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-04",
+      "transaction_ids": [
+        "T000072",
+        "T000679",
+        "T000790",
+        "T000982"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-04",
+      "transaction_ids": [
+        "T000139",
+        "T000284",
+        "T000995"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-04",
+      "transaction_ids": [
+        "T000373",
+        "T000505",
+        "T000803"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000033",
+        "T000096",
+        "T000259",
+        "T000267",
+        "T000387",
+        "T000402",
+        "T000582",
+        "T000604",
+        "T000696",
+        "T000753",
+        "T000797",
+        "T000905"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000059",
+        "T000103",
+        "T000184",
+        "T000482",
+        "T000691"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000069",
+        "T000118",
+        "T000212",
+        "T000319",
+        "T000350",
+        "T000404",
+        "T000444",
+        "T000475",
+        "T000485",
+        "T000610",
+        "T000970",
+        "T000998"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000102",
+        "T000158",
+        "T000240",
+        "T000314",
+        "T000315",
+        "T000539",
+        "T000930",
+        "T000976"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000290",
+        "T000436",
+        "T000535",
+        "T000603",
+        "T000608",
+        "T000621",
+        "T000771"
+      ],
+      "kind": "unmatched_scenario_target"
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000027",
+        "T000167",
+        "T000288",
+        "T000613",
+        "T000989"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000069",
+        "T000212",
+        "T000350",
+        "T000444",
+        "T000475",
+        "T000970"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000102",
+        "T000240",
+        "T000314",
+        "T000315",
+        "T000930"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000178",
+        "T000550",
+        "T000694",
+        "T000707",
+        "T000736",
+        "T000767",
+        "T000789",
+        "T000807",
+        "T000867",
+        "T000873",
+        "T000999"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000212",
+        "T000319",
+        "T000350",
+        "T000444",
+        "T000970",
+        "T000998"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000212",
+        "T000319",
+        "T000404",
+        "T000444",
+        "T000970",
+        "T000998"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000212",
+        "T000350",
+        "T000444",
+        "T000475",
+        "T000970",
+        "T000998"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000259",
+        "T000387",
+        "T000402",
+        "T000696",
+        "T000753",
+        "T000797"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000280",
+        "T000320",
+        "T000375",
+        "T000525",
+        "T000527",
+        "T000578"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000018",
+        "T000294"
+      ],
+      "kind": "ambiguous_business_exact",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000041",
+        "T000637"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000093",
+        "T000333"
+      ],
+      "kind": "ambiguous_business_exact",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000135",
+        "T000372"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000164",
+        "T000199",
+        "T000401"
+      ],
+      "kind": "ambiguous_business_exact",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000243",
+        "T000658"
+      ],
+      "kind": "unmatched_prediction_or_duplicate",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000281",
+        "T000875"
+      ],
+      "kind": "ambiguous_business_exact",
+      "unmatched_count": 1
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000287",
+        "T000378"
+      ],
+      "kind": "ambiguous_business_exact",
+      "unmatched_count": 1
+    }
+  ],
+  "notes": "TP/FP/FN относительно сценарных кандидатов, не независимой разметки. Неоднозначные и случайные совпадения требуют разметчика. Не использовать как основание приёмки или автоматической настройки."
+}

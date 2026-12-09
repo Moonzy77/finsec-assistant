@@ -1,0 +1,1415 @@
+{
+  "$defs": {
+    "AnalysisResult": {
+      "additionalProperties": false,
+      "properties": {
+        "analysis_digest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Analysis Digest",
+          "type": "string"
+        },
+        "engine_version": {
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+          "title": "Engine Version",
+          "type": "string"
+        },
+        "dataset_digest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Dataset Digest",
+          "type": "string"
+        },
+        "rule_runs": {
+          "items": {
+            "$ref": "#/$defs/RuleRun"
+          },
+          "title": "Rule Runs",
+          "type": "array"
+        },
+        "facts": {
+          "items": {
+            "$ref": "#/$defs/Fact"
+          },
+          "title": "Facts",
+          "type": "array"
+        },
+        "summary": {
+          "$ref": "#/$defs/AnalysisSummary"
+        },
+        "status": {
+          "enum": [
+            "complete",
+            "partial",
+            "error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "limitations": {
+          "items": {
+            "$ref": "#/$defs/finsec__domain__findings__Limitation"
+          },
+          "title": "Limitations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "analysis_digest",
+        "engine_version",
+        "dataset_digest",
+        "rule_runs",
+        "facts",
+        "summary",
+        "status",
+        "limitations"
+      ],
+      "title": "AnalysisResult",
+      "type": "object"
+    },
+    "AnalysisSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "transaction_count": {
+          "minimum": 0,
+          "title": "Transaction Count",
+          "type": "integer"
+        },
+        "total_minor": {
+          "minimum": 0,
+          "title": "Total Minor",
+          "type": "integer"
+        },
+        "finding_count": {
+          "minimum": 0,
+          "title": "Finding Count",
+          "type": "integer"
+        },
+        "flagged_transaction_count": {
+          "minimum": 0,
+          "title": "Flagged Transaction Count",
+          "type": "integer"
+        },
+        "flagged_minor": {
+          "minimum": 0,
+          "title": "Flagged Minor",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "transaction_count",
+        "total_minor",
+        "finding_count",
+        "flagged_transaction_count",
+        "flagged_minor"
+      ],
+      "title": "AnalysisSummary",
+      "type": "object"
+    },
+    "Conclusion": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "explanations": {
+          "items": {
+            "$ref": "#/$defs/Explanation"
+          },
+          "maxItems": 6,
+          "title": "Explanations",
+          "type": "array"
+        },
+        "summary": {
+          "$ref": "#/$defs/Interpretation"
+        },
+        "hypotheses": {
+          "items": {
+            "$ref": "#/$defs/Hypothesis"
+          },
+          "maxItems": 4,
+          "title": "Hypotheses",
+          "type": "array"
+        },
+        "alternatives": {
+          "items": {
+            "$ref": "#/$defs/Hypothesis"
+          },
+          "maxItems": 4,
+          "title": "Alternatives",
+          "type": "array"
+        },
+        "missing_information": {
+          "items": {
+            "$ref": "#/$defs/Interpretation"
+          },
+          "maxItems": 5,
+          "title": "Missing Information",
+          "type": "array"
+        },
+        "recommendations": {
+          "items": {
+            "$ref": "#/$defs/Recommendation"
+          },
+          "maxItems": 5,
+          "minItems": 1,
+          "title": "Recommendations",
+          "type": "array"
+        },
+        "limitations": {
+          "items": {
+            "$ref": "#/$defs/finsec__domain__conclusions__Limitation"
+          },
+          "maxItems": 5,
+          "title": "Limitations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "schema_version",
+        "explanations",
+        "summary",
+        "hypotheses",
+        "alternatives",
+        "missing_information",
+        "recommendations",
+        "limitations"
+      ],
+      "title": "Conclusion",
+      "type": "object"
+    },
+    "ConclusionState": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "default": "not_requested",
+          "enum": [
+            "not_requested",
+            "running",
+            "valid",
+            "failed",
+            "stale"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "materials_digest": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Materials Digest"
+        },
+        "context_digest": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context Digest"
+        },
+        "context_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context Version"
+        },
+        "schema_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Schema Version"
+        },
+        "prompt_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prompt Version"
+        },
+        "attempt_count": {
+          "default": 0,
+          "maximum": 2,
+          "minimum": 0,
+          "title": "Attempt Count",
+          "type": "integer"
+        },
+        "attempt_outcomes": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 2,
+          "title": "Attempt Outcomes",
+          "type": "array"
+        },
+        "elapsed_ms": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Elapsed Ms"
+        },
+        "error_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error Code"
+        },
+        "generated_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Generated At"
+        },
+        "backend": {
+          "anyOf": [
+            {
+              "const": "llama.cpp-loopback",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Backend"
+        },
+        "payload": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Conclusion"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "ConclusionState",
+      "type": "object"
+    },
+    "Dataset": {
+      "additionalProperties": false,
+      "properties": {
+        "source_kind": {
+          "enum": [
+            "csv",
+            "synthetic",
+            "demo"
+          ],
+          "title": "Source Kind",
+          "type": "string"
+        },
+        "source_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "transactions": {
+          "items": {
+            "$ref": "#/$defs/Transaction"
+          },
+          "maxItems": 10000,
+          "minItems": 1,
+          "title": "Transactions",
+          "type": "array"
+        },
+        "dataset_digest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Dataset Digest",
+          "type": "string"
+        },
+        "generator_manifest": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/GeneratorManifest"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "source_kind",
+        "source_sha256",
+        "transactions",
+        "dataset_digest"
+      ],
+      "title": "Dataset",
+      "type": "object"
+    },
+    "Explanation": {
+      "additionalProperties": false,
+      "properties": {
+        "finding_ref": {
+          "pattern": "^F[0-9]{3}$",
+          "title": "Finding Ref",
+          "type": "string"
+        },
+        "fact_refs": {
+          "items": {
+            "pattern": "^K[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Fact Refs",
+          "type": "array"
+        },
+        "text": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "finding_ref",
+        "fact_refs",
+        "text"
+      ],
+      "title": "Explanation",
+      "type": "object"
+    },
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "fact_id": {
+          "title": "Fact Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "amount_minor",
+            "count",
+            "duration_seconds",
+            "ratio",
+            "utc",
+            "text"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "$ref": "#/$defs/Ratio"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Value"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "scope": {
+          "enum": [
+            "dataset",
+            "selection",
+            "finding"
+          ],
+          "title": "Scope",
+          "type": "string"
+        },
+        "source_tx_ids": {
+          "items": {
+            "maxLength": 64,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+            "type": "string"
+          },
+          "title": "Source Tx Ids",
+          "type": "array"
+        },
+        "rule_id": {
+          "anyOf": [
+            {
+              "enum": [
+                "R-01",
+                "R-02",
+                "R-03",
+                "R-04",
+                "R-05",
+                "R-07"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rule Id"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fact_id",
+        "kind",
+        "value",
+        "unit",
+        "scope",
+        "source_tx_ids",
+        "method"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "Finding": {
+      "additionalProperties": false,
+      "properties": {
+        "finding_id": {
+          "title": "Finding Id",
+          "type": "string"
+        },
+        "rule_id": {
+          "enum": [
+            "R-01",
+            "R-02",
+            "R-03",
+            "R-04",
+            "R-05",
+            "R-07"
+          ],
+          "title": "Rule Id",
+          "type": "string"
+        },
+        "rule_version": {
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+          "title": "Rule Version",
+          "type": "string"
+        },
+        "transaction_ids": {
+          "items": {
+            "maxLength": 64,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+            "type": "string"
+          },
+          "maxItems": 10000,
+          "minItems": 1,
+          "title": "Transaction Ids",
+          "type": "array"
+        },
+        "participant_ids": {
+          "items": {
+            "maxLength": 64,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+            "type": "string"
+          },
+          "title": "Participant Ids",
+          "type": "array"
+        },
+        "fact_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Fact Ids",
+          "type": "array"
+        },
+        "parameters": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/R01Params"
+            },
+            {
+              "$ref": "#/$defs/R02Params"
+            },
+            {
+              "$ref": "#/$defs/R03Params"
+            },
+            {
+              "$ref": "#/$defs/R04Params"
+            },
+            {
+              "$ref": "#/$defs/R05Params"
+            },
+            {
+              "$ref": "#/$defs/R07Params"
+            }
+          ],
+          "title": "Parameters"
+        },
+        "reason_code": {
+          "title": "Reason Code",
+          "type": "string"
+        },
+        "priority": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "priority_reason": {
+          "title": "Priority Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "finding_id",
+        "rule_id",
+        "rule_version",
+        "transaction_ids",
+        "participant_ids",
+        "fact_ids",
+        "parameters",
+        "reason_code",
+        "priority",
+        "priority_reason"
+      ],
+      "title": "Finding",
+      "type": "object"
+    },
+    "GeneratorManifest": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "title": "Version",
+          "type": "string"
+        },
+        "seed": {
+          "title": "Seed",
+          "type": "integer"
+        },
+        "size": {
+          "maximum": 10000,
+          "minimum": 1,
+          "title": "Size",
+          "type": "integer"
+        },
+        "scenario_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Scenario Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "version",
+        "seed",
+        "size",
+        "scenario_ids"
+      ],
+      "title": "GeneratorManifest",
+      "type": "object"
+    },
+    "Hypothesis": {
+      "additionalProperties": false,
+      "properties": {
+        "fact_refs": {
+          "items": {
+            "pattern": "^K[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Fact Refs",
+          "type": "array"
+        },
+        "finding_refs": {
+          "items": {
+            "pattern": "^F[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "title": "Finding Refs",
+          "type": "array"
+        },
+        "text": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "caveat": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Caveat",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fact_refs",
+        "finding_refs",
+        "text",
+        "caveat"
+      ],
+      "title": "Hypothesis",
+      "type": "object"
+    },
+    "Interpretation": {
+      "additionalProperties": false,
+      "properties": {
+        "fact_refs": {
+          "items": {
+            "pattern": "^K[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Fact Refs",
+          "type": "array"
+        },
+        "finding_refs": {
+          "items": {
+            "pattern": "^F[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "title": "Finding Refs",
+          "type": "array"
+        },
+        "text": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fact_refs",
+        "finding_refs",
+        "text"
+      ],
+      "title": "Interpretation",
+      "type": "object"
+    },
+    "R01Params": {
+      "additionalProperties": false,
+      "properties": {
+        "history_seconds": {
+          "default": 2592000,
+          "exclusiveMinimum": 0,
+          "title": "History Seconds",
+          "type": "integer"
+        },
+        "min_history": {
+          "default": 5,
+          "exclusiveMinimum": 0,
+          "title": "Min History",
+          "type": "integer"
+        },
+        "multiplier": {
+          "default": 5,
+          "exclusiveMinimum": 0,
+          "title": "Multiplier",
+          "type": "integer"
+        },
+        "min_minor": {
+          "default": 10000000,
+          "exclusiveMinimum": 0,
+          "title": "Min Minor",
+          "type": "integer"
+        }
+      },
+      "title": "R01Params",
+      "type": "object"
+    },
+    "R02Params": {
+      "additionalProperties": false,
+      "properties": {
+        "window_seconds": {
+          "default": 86400,
+          "exclusiveMinimum": 0,
+          "title": "Window Seconds",
+          "type": "integer"
+        },
+        "min_count": {
+          "default": 3,
+          "exclusiveMinimum": 0,
+          "title": "Min Count",
+          "type": "integer"
+        },
+        "individual_lt_minor": {
+          "default": 10000000,
+          "exclusiveMinimum": 0,
+          "title": "Individual Lt Minor",
+          "type": "integer"
+        },
+        "total_min_minor": {
+          "default": 10000000,
+          "exclusiveMinimum": 0,
+          "title": "Total Min Minor",
+          "type": "integer"
+        }
+      },
+      "title": "R02Params",
+      "type": "object"
+    },
+    "R03Params": {
+      "additionalProperties": false,
+      "properties": {
+        "window_seconds": {
+          "default": 86400,
+          "exclusiveMinimum": 0,
+          "title": "Window Seconds",
+          "type": "integer"
+        },
+        "min_minor": {
+          "default": 1000000,
+          "exclusiveMinimum": 0,
+          "title": "Min Minor",
+          "type": "integer"
+        },
+        "tolerance": {
+          "$ref": "#/$defs/Ratio",
+          "default": {
+            "numerator": 1,
+            "denominator": 10
+          }
+        }
+      },
+      "title": "R03Params",
+      "type": "object"
+    },
+    "R04Params": {
+      "additionalProperties": false,
+      "properties": {
+        "window_seconds": {
+          "default": 259200,
+          "exclusiveMinimum": 0,
+          "title": "Window Seconds",
+          "type": "integer"
+        },
+        "min_minor": {
+          "default": 1000000,
+          "exclusiveMinimum": 0,
+          "title": "Min Minor",
+          "type": "integer"
+        },
+        "tolerance": {
+          "$ref": "#/$defs/Ratio",
+          "default": {
+            "numerator": 1,
+            "denominator": 5
+          }
+        }
+      },
+      "title": "R04Params",
+      "type": "object"
+    },
+    "R05Params": {
+      "additionalProperties": false,
+      "properties": {
+        "window_seconds": {
+          "default": 3600,
+          "exclusiveMinimum": 0,
+          "title": "Window Seconds",
+          "type": "integer"
+        },
+        "baseline_days": {
+          "default": 7,
+          "exclusiveMinimum": 0,
+          "title": "Baseline Days",
+          "type": "integer"
+        },
+        "history_seconds": {
+          "default": 691200,
+          "exclusiveMinimum": 0,
+          "title": "History Seconds",
+          "type": "integer"
+        },
+        "min_history": {
+          "default": 10,
+          "exclusiveMinimum": 0,
+          "title": "Min History",
+          "type": "integer"
+        },
+        "min_count": {
+          "default": 5,
+          "exclusiveMinimum": 0,
+          "title": "Min Count",
+          "type": "integer"
+        },
+        "multiplier": {
+          "default": 3,
+          "exclusiveMinimum": 0,
+          "title": "Multiplier",
+          "type": "integer"
+        }
+      },
+      "title": "R05Params",
+      "type": "object"
+    },
+    "R07Params": {
+      "additionalProperties": false,
+      "properties": {
+        "window_seconds": {
+          "default": 172800,
+          "exclusiveMinimum": 0,
+          "title": "Window Seconds",
+          "type": "integer"
+        },
+        "min_count": {
+          "default": 2,
+          "exclusiveMinimum": 0,
+          "title": "Min Count",
+          "type": "integer"
+        }
+      },
+      "title": "R07Params",
+      "type": "object"
+    },
+    "Ratio": {
+      "additionalProperties": false,
+      "properties": {
+        "numerator": {
+          "title": "Numerator",
+          "type": "integer"
+        },
+        "denominator": {
+          "exclusiveMinimum": 0,
+          "title": "Denominator",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator"
+      ],
+      "title": "Ratio",
+      "type": "object"
+    },
+    "Recommendation": {
+      "additionalProperties": false,
+      "properties": {
+        "fact_refs": {
+          "items": {
+            "pattern": "^K[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Fact Refs",
+          "type": "array"
+        },
+        "finding_refs": {
+          "items": {
+            "pattern": "^F[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 6,
+          "title": "Finding Refs",
+          "type": "array"
+        },
+        "text": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "rationale": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Rationale",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fact_refs",
+        "finding_refs",
+        "text",
+        "rationale"
+      ],
+      "title": "Recommendation",
+      "type": "object"
+    },
+    "RuleRun": {
+      "additionalProperties": false,
+      "properties": {
+        "rule_id": {
+          "enum": [
+            "R-01",
+            "R-02",
+            "R-03",
+            "R-04",
+            "R-05",
+            "R-07"
+          ],
+          "title": "Rule Id",
+          "type": "string"
+        },
+        "version": {
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+          "title": "Version",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "disabled",
+            "complete",
+            "partial",
+            "error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "evaluated_count": {
+          "minimum": 0,
+          "title": "Evaluated Count",
+          "type": "integer"
+        },
+        "insufficient_history_count": {
+          "minimum": 0,
+          "title": "Insufficient History Count",
+          "type": "integer"
+        },
+        "insufficient_tx_ids": {
+          "items": {
+            "maxLength": 64,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+            "type": "string"
+          },
+          "title": "Insufficient Tx Ids",
+          "type": "array"
+        },
+        "limitations": {
+          "items": {
+            "$ref": "#/$defs/finsec__domain__findings__Limitation"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "findings": {
+          "items": {
+            "$ref": "#/$defs/Finding"
+          },
+          "title": "Findings",
+          "type": "array"
+        },
+        "diagnostics": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "title": "Diagnostics",
+          "type": "object"
+        }
+      },
+      "required": [
+        "rule_id",
+        "version",
+        "status",
+        "evaluated_count",
+        "insufficient_history_count",
+        "insufficient_tx_ids",
+        "limitations",
+        "findings",
+        "diagnostics"
+      ],
+      "title": "RuleRun",
+      "type": "object"
+    },
+    "RuleSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "rule_id": {
+          "enum": [
+            "R-01",
+            "R-02",
+            "R-03",
+            "R-04",
+            "R-05",
+            "R-07"
+          ],
+          "title": "Rule Id",
+          "type": "string"
+        },
+        "version": {
+          "default": "1.0.0",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+          "title": "Version",
+          "type": "string"
+        },
+        "enabled": {
+          "default": true,
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        "parameters": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/R01Params"
+            },
+            {
+              "$ref": "#/$defs/R02Params"
+            },
+            {
+              "$ref": "#/$defs/R03Params"
+            },
+            {
+              "$ref": "#/$defs/R04Params"
+            },
+            {
+              "$ref": "#/$defs/R05Params"
+            },
+            {
+              "$ref": "#/$defs/R07Params"
+            }
+          ],
+          "title": "Parameters"
+        }
+      },
+      "required": [
+        "rule_id",
+        "parameters"
+      ],
+      "title": "RuleSpec",
+      "type": "object"
+    },
+    "Selection": {
+      "additionalProperties": false,
+      "properties": {
+        "seed_finding_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Seed Finding Ids",
+          "type": "array"
+        },
+        "proposed_tx_ids": {
+          "items": {
+            "maxLength": 64,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+            "type": "string"
+          },
+          "title": "Proposed Tx Ids",
+          "type": "array"
+        },
+        "confirmed_tx_ids": {
+          "items": {
+            "maxLength": 64,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+            "type": "string"
+          },
+          "title": "Confirmed Tx Ids",
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "confirmed"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "basis_analysis_digest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Basis Analysis Digest",
+          "type": "string"
+        }
+      },
+      "required": [
+        "seed_finding_ids",
+        "proposed_tx_ids",
+        "confirmed_tx_ids",
+        "status",
+        "basis_analysis_digest"
+      ],
+      "title": "Selection",
+      "type": "object"
+    },
+    "SourceRow": {
+      "additionalProperties": false,
+      "properties": {
+        "record_no": {
+          "exclusiveMinimum": 0,
+          "title": "Record No",
+          "type": "integer"
+        },
+        "line_start": {
+          "exclusiveMinimum": 0,
+          "title": "Line Start",
+          "type": "integer"
+        },
+        "line_end": {
+          "exclusiveMinimum": 0,
+          "title": "Line End",
+          "type": "integer"
+        },
+        "raw_timestamp": {
+          "maxLength": 25,
+          "title": "Raw Timestamp",
+          "type": "string"
+        },
+        "raw_amount": {
+          "maxLength": 15,
+          "title": "Raw Amount",
+          "type": "string"
+        }
+      },
+      "required": [
+        "record_no",
+        "line_start",
+        "line_end",
+        "raw_timestamp",
+        "raw_amount"
+      ],
+      "title": "SourceRow",
+      "type": "object"
+    },
+    "Transaction": {
+      "additionalProperties": false,
+      "properties": {
+        "transaction_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+          "title": "Transaction Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "sender_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+          "title": "Sender Id",
+          "type": "string"
+        },
+        "receiver_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+          "title": "Receiver Id",
+          "type": "string"
+        },
+        "amount_minor": {
+          "exclusiveMinimum": 0,
+          "maximum": 99999999999999,
+          "title": "Amount Minor",
+          "type": "integer"
+        },
+        "currency": {
+          "const": "RUB",
+          "title": "Currency",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "maxLength": 1024,
+          "title": "Description",
+          "type": "string"
+        },
+        "sender_name": {
+          "default": "",
+          "maxLength": 128,
+          "title": "Sender Name",
+          "type": "string"
+        },
+        "receiver_name": {
+          "default": "",
+          "maxLength": 128,
+          "title": "Receiver Name",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRow"
+        }
+      },
+      "required": [
+        "transaction_id",
+        "timestamp",
+        "sender_id",
+        "receiver_id",
+        "amount_minor",
+        "currency",
+        "source"
+      ],
+      "title": "Transaction",
+      "type": "object"
+    },
+    "finsec__domain__conclusions__Limitation": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 400,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "fact_refs": {
+          "items": {
+            "pattern": "^K[0-9]{3}$",
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Fact Refs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "fact_refs"
+      ],
+      "title": "Limitation",
+      "type": "object"
+    },
+    "finsec__domain__findings__Limitation": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ],
+      "title": "Limitation",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "case_id": {
+      "maxLength": 64,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$",
+      "title": "Case Id",
+      "type": "string"
+    },
+    "title": {
+      "maxLength": 160,
+      "minLength": 1,
+      "title": "Title",
+      "type": "string"
+    },
+    "description": {
+      "maxLength": 2000,
+      "title": "Description",
+      "type": "string"
+    },
+    "created_at": {
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "title": "Updated At",
+      "type": "string"
+    },
+    "dataset": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Dataset"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "rules": {
+      "items": {
+        "$ref": "#/$defs/RuleSpec"
+      },
+      "title": "Rules",
+      "type": "array"
+    },
+    "analysis": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/AnalysisResult"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "selection": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Selection"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "conclusion": {
+      "$ref": "#/$defs/ConclusionState"
+    }
+  },
+  "required": [
+    "case_id",
+    "title",
+    "description",
+    "created_at",
+    "updated_at",
+    "rules",
+    "conclusion"
+  ],
+  "title": "Case",
+  "type": "object"
+}

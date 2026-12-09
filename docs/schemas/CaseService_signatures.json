@@ -1,0 +1,16 @@
+{
+  "confirm_materials": "(self, tx_ids) -> 'Selection'",
+  "export_html": "(self, path: 'str | Path') -> 'None'",
+  "generate_conclusion": "(self, cancel=None) -> 'ConclusionState'",
+  "generate_dataset": "(self, spec: 'GeneratorSpec') -> 'Dataset'",
+  "get_views": "(self, scope: 'Scope' = 'dataset', filters: 'ViewFilters | None' = None) -> 'CaseViews'",
+  "import_csv": "(self, path: 'str | Path') -> 'Dataset'",
+  "new_case": "(self, title: 'str', description: 'str' = '') -> 'Case'",
+  "open_case": "(self, path: 'str | Path') -> 'Case'",
+  "open_demo": "(self) -> 'Case'",
+  "propose_materials": "(self, seed_ids=None) -> 'Selection'",
+  "run_analysis": "(self, budget: 'AnalysisBudget | None' = None, cancel=None) -> 'AnalysisResult'",
+  "save_case": "(self, path: 'str | Path') -> 'None'",
+  "set_enabled_rules": "(self, ids) -> 'Case'",
+  "snapshot": "(self) -> 'Case'"
+}

@@ -1,0 +1,548 @@
+{
+  "engine_id": "architecture-reference-v1",
+  "status": "complete",
+  "dataset_sha256": "2a6d4f514c34746b5111051ad793d4bd17b271b16e653345d9a5e14fb8ae65f1",
+  "events": [
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000045"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000162"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000274"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000281"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000284"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000330"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000371"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000437"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000449"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000459"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000537"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000540"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000590"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000658"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000683"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000770"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000822"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000871"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000875"
+      ]
+    },
+    {
+      "rule_id": "R-01",
+      "transaction_ids": [
+        "T000965"
+      ]
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000102",
+        "T000930",
+        "T000976"
+      ]
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000240",
+        "T000314",
+        "T000539"
+      ]
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000460",
+        "T000465",
+        "T000645"
+      ]
+    },
+    {
+      "rule_id": "R-02",
+      "transaction_ids": [
+        "T000722",
+        "T000728",
+        "T000953"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000036",
+        "T000058"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000045",
+        "T000642"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000061",
+        "T000521"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000092",
+        "T000262"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000116",
+        "T000362"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000122",
+        "T000536"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000139",
+        "T000995"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000157",
+        "T000198"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000198",
+        "T000683"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000210",
+        "T000453"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000307",
+        "T000453"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000328",
+        "T000516"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000328",
+        "T000565"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000384",
+        "T000523"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000565",
+        "T000828"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000589",
+        "T000758"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000636",
+        "T000717"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000666",
+        "T000948"
+      ]
+    },
+    {
+      "rule_id": "R-03",
+      "transaction_ids": [
+        "T000758",
+        "T000965"
+      ]
+    },
+    {
+      "rule_id": "R-04",
+      "transaction_ids": [
+        "T000157",
+        "T000198",
+        "T000683"
+      ]
+    },
+    {
+      "rule_id": "R-04",
+      "transaction_ids": [
+        "T000210",
+        "T000307",
+        "T000453"
+      ]
+    },
+    {
+      "rule_id": "R-04",
+      "transaction_ids": [
+        "T000328",
+        "T000516",
+        "T000565",
+        "T000828"
+      ]
+    },
+    {
+      "rule_id": "R-04",
+      "transaction_ids": [
+        "T000589",
+        "T000758",
+        "T000965"
+      ]
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000027",
+        "T000167",
+        "T000288",
+        "T000613",
+        "T000989"
+      ]
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000069",
+        "T000212",
+        "T000350",
+        "T000444",
+        "T000475",
+        "T000970"
+      ]
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000102",
+        "T000240",
+        "T000314",
+        "T000315",
+        "T000930"
+      ]
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000147",
+        "T000223",
+        "T000224",
+        "T000673",
+        "T000695",
+        "T000901"
+      ]
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000178",
+        "T000550",
+        "T000694",
+        "T000707",
+        "T000736",
+        "T000767",
+        "T000789",
+        "T000807",
+        "T000867",
+        "T000873",
+        "T000999"
+      ]
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000212",
+        "T000319",
+        "T000350",
+        "T000444",
+        "T000970",
+        "T000998"
+      ]
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000212",
+        "T000319",
+        "T000404",
+        "T000444",
+        "T000970",
+        "T000998"
+      ]
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000212",
+        "T000350",
+        "T000444",
+        "T000475",
+        "T000970",
+        "T000998"
+      ]
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000259",
+        "T000387",
+        "T000402",
+        "T000696",
+        "T000753",
+        "T000797"
+      ]
+    },
+    {
+      "rule_id": "R-05",
+      "transaction_ids": [
+        "T000280",
+        "T000320",
+        "T000375",
+        "T000525",
+        "T000527",
+        "T000578"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000018",
+        "T000294"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000021",
+        "T000601"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000041",
+        "T000637"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000063",
+        "T000947",
+        "T000959"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000093",
+        "T000333"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000135",
+        "T000372"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000164",
+        "T000199",
+        "T000401"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000243",
+        "T000658"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000281",
+        "T000875"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000287",
+        "T000378"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000460",
+        "T000465",
+        "T000645"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000579",
+        "T000823",
+        "T000917"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000632",
+        "T000934"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000722",
+        "T000728",
+        "T000953"
+      ]
+    },
+    {
+      "rule_id": "R-07",
+      "transaction_ids": [
+        "T000938",
+        "T000941"
+      ]
+    }
+  ]
+}
