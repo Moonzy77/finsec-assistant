@@ -24,3 +24,27 @@ runtime/
 .vscode/
 .idea/
 *.iso
+
+# Local investigation data
+cases/
+logs/
+finsec-evaluation/
+browser-results/
+
+# Virtual machines and models
+*.ova
+*.vdi
+*.vmdk
+*.safetensors
+*.part
+
+# Private network configuration
+*.local.yml
+*.local.yaml
+finsec-tunnel.yaml
+finsec-tunnel.yml
+config.local.json
+
+# Build artifacts
+build/
+dist/
