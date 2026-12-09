@@ -1,0 +1,6 @@
+# Python 3.13 (Debian 13, Linux x86_64); versions from test environment
+pydantic==2.13.5
+pydantic-core==2.46.5
+annotated-types==0.8.0
+typing-extensions==4.16.0
+typing-inspection==0.4.4
